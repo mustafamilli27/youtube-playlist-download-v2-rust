@@ -1,0 +1,16 @@
+[package]
+name = "mp3-indirici"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+
+[dependencies]
+eframe = "0.29"
+rfd = "0.15"
+ureq = "2"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+dirs = "5"
+
+[profile.release]
+strip = true
+lto = true
